@@ -1,124 +1,122 @@
-{
-  "presets": [
-    {
-      "path": "layout.jinja",
-      "settings": {
-        "ar": {
-          "style_mood": "calm",
-          "style_fit_ok": "#1F9D5C",
-          "style_palette": "mood",
-          "style_highlight": "#8A5A3C",
-          "style_heading_font": "auto"
-        }
-      }
-    },
-    {
-      "path": "templates/home.jinja",
-      "settings": {
-        "components": {
-          "ar": [
-            {
-              "meta": {},
-              "display": true,
-              "settings": {
-                "slides": null,
-                "seconds": 6,
-                "full_width": true
-              },
-              "template": "sections/fwy-hero.jinja",
-              "section_id": "dfd380b0-fc96-4ab0-ad92-97764d0aba8a"
-            },
-            {
-              "meta": {},
-              "display": true,
-              "settings": {
-                "title": "جرّب الإطلالة على موديل حقيقي",
-                "eyebrow": "غرفة القياس",
-                "subtitle": "اختر القطعة وتلبسها الموديل على طول. غيّر اللون، جرّب مقاسك، وأضف الإطلالة كاملة.",
-                "show_steps": true,
-                "rack_columns": "3"
-              },
-              "template": "sections/fwy-fitroom.jinja",
-              "section_id": "da1c669a-52f2-4129-a58d-32564c73821c"
-            },
-            {
-              "meta": {},
-              "display": true,
-              "settings": {
-                "image": null,
-                "label": "إصدار خاص",
-                "title": "مجموعة المساء",
-                "products": {
-                  "id": 0,
-                  "type": "sale_products"
-                },
-                "launch_at": "2026-12-04 21:00",
-                "button_url": null,
-                "button_text": "تسوّق المجموعة",
-                "description": "قطع بعدد محدود، مخيّطة بعناية، وتنتهي بانتهاء الكمية.",
-                "launch_note": "الإطلاق الجمعة ٩:٠٠ م",
-                "notify_text": "ذكّرني وقت الإطلاق",
-                "low_stock_from": 20,
-                "lock_before_launch": true
-              },
-              "template": "sections/fwy-drop.jinja",
-              "section_id": "3e7ed39b-edc0-4960-8062-dd23fd5c3717"
-            },
-            {
-              "meta": {},
-              "display": true,
-              "settings": {
-                "title": "الجديد عندنا",
-                "layout": "carousel",
-                "products": {
-                  "id": 0,
-                  "type": "recent_products"
-                },
-                "more_text": null,
-                "display_more": true
-              },
-              "template": "sections/products.jinja",
-              "section_id": "2aa1ec9d-ff2d-4ae1-85ae-e8bbc70af9b2"
-            },
-            {
-              "meta": {},
-              "display": true,
-              "settings": {
-                "title": "تسوّق حسب الماركة",
-                "brands": null,
-                "eyebrow": "ماركاتنا"
-              },
-              "template": "sections/fwy-brands.jinja",
-              "section_id": "d979ba98-8049-4112-ae09-1d9db8bf5201"
-            },
-            {
-              "meta": {},
-              "display": true,
-              "settings": {
-                "title": "لوّن لي",
-                "colors": null,
-                "button_text": "افتح الكاميرا",
-                "description": "صوّر أي شي، ونطلع لك القطع اللي بلونه"
-              },
-              "template": "sections/fwy-color-finder.jinja",
-              "section_id": "d6573e73-2160-4fb1-9dc6-2fb5851f503e"
-            },
-            {
-              "meta": {},
-              "display": true,
-              "settings": {
-                "title": "اختاري على ذوقك",
-                "products": {
-                  "id": 0,
-                  "type": "recent_products"
-                }
-              },
-              "template": "sections/fwy-feed.jinja",
-              "section_id": "b02032db-00e7-4374-b377-07ad73e72e03"
-            }
-          ]
-        }
+[
+  {
+    "path": "layout.jinja",
+    "settings": {
+      "ar": {
+        "style_mood": "calm",
+        "style_fit_ok": "#1F9D5C",
+        "style_palette": "mood",
+        "style_highlight": "#8A5A3C",
+        "style_heading_font": "auto"
       }
     }
-  ]
-}
+  },
+  {
+    "path": "templates/home.jinja",
+    "settings": {
+      "components": {
+        "ar": [
+          {
+            "meta": {},
+            "display": true,
+            "settings": {
+              "slides": null,
+              "seconds": 6,
+              "full_width": true
+            },
+            "template": "sections/fwy-hero.jinja",
+            "section_id": "dfd380b0-fc96-4ab0-ad92-97764d0aba8a"
+          },
+          {
+            "meta": {},
+            "display": true,
+            "settings": {
+              "title": "جرّب الإطلالة على موديل حقيقي",
+              "eyebrow": "غرفة القياس",
+              "subtitle": "اختر القطعة وتلبسها الموديل على طول. غيّر اللون، جرّب مقاسك، وأضف الإطلالة كاملة.",
+              "show_steps": true,
+              "rack_columns": "3"
+            },
+            "template": "sections/fwy-fitroom.jinja",
+            "section_id": "da1c669a-52f2-4129-a58d-32564c73821c"
+          },
+          {
+            "meta": {},
+            "display": true,
+            "settings": {
+              "image": null,
+              "label": "إصدار خاص",
+              "title": "مجموعة المساء",
+              "products": {
+                "id": 0,
+                "type": "sale_products"
+              },
+              "launch_at": "2026-12-04 21:00",
+              "button_url": null,
+              "button_text": "تسوّق المجموعة",
+              "description": "قطع بعدد محدود، مخيّطة بعناية، وتنتهي بانتهاء الكمية.",
+              "launch_note": "الإطلاق الجمعة ٩:٠٠ م",
+              "notify_text": "ذكّرني وقت الإطلاق",
+              "low_stock_from": 20,
+              "lock_before_launch": true
+            },
+            "template": "sections/fwy-drop.jinja",
+            "section_id": "3e7ed39b-edc0-4960-8062-dd23fd5c3717"
+          },
+          {
+            "meta": {},
+            "display": true,
+            "settings": {
+              "title": "الجديد عندنا",
+              "layout": "carousel",
+              "products": {
+                "id": 0,
+                "type": "recent_products"
+              },
+              "more_text": null,
+              "display_more": true
+            },
+            "template": "sections/products.jinja",
+            "section_id": "2aa1ec9d-ff2d-4ae1-85ae-e8bbc70af9b2"
+          },
+          {
+            "meta": {},
+            "display": true,
+            "settings": {
+              "title": "تسوّق حسب الماركة",
+              "brands": null,
+              "eyebrow": "ماركاتنا"
+            },
+            "template": "sections/fwy-brands.jinja",
+            "section_id": "d979ba98-8049-4112-ae09-1d9db8bf5201"
+          },
+          {
+            "meta": {},
+            "display": true,
+            "settings": {
+              "title": "لوّن لي",
+              "colors": null,
+              "button_text": "افتح الكاميرا",
+              "description": "صوّر أي شي، ونطلع لك القطع اللي بلونه"
+            },
+            "template": "sections/fwy-color-finder.jinja",
+            "section_id": "d6573e73-2160-4fb1-9dc6-2fb5851f503e"
+          },
+          {
+            "meta": {},
+            "display": true,
+            "settings": {
+              "title": "اختاري على ذوقك",
+              "products": {
+                "id": 0,
+                "type": "recent_products"
+              }
+            },
+            "template": "sections/fwy-feed.jinja",
+            "section_id": "b02032db-00e7-4374-b377-07ad73e72e03"
+          }
+        ]
+      }
+    }
+  }
+]
